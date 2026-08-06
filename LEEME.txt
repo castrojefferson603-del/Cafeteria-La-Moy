@@ -1,0 +1,5 @@
+INSTRUCCIONES
+1. Abre index.html.
+2. Cambia tu nombre y número de cuenta.
+3. Sustituye los textos o fotos por las reales de la cafetería.
+4. Sube los archivos a tu hosting o usa el contenido en Google Sites.
